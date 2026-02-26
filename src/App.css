@@ -1,0 +1,41 @@
+@import "tailwindcss";
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+body,
+html {
+  position: relative;
+  background-color: #eddcc6;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  height: 400px;
+  background-color: #fff;
+  position: relative;
+  /* border: 1px solid black; */
+  border-radius: 50px;
+  box-shadow: 0 8px 14px #000;
+}
+
+.form-register {
+  display: flex;
+  flex-direction: column;
+  width: 780px;
+  height: 400px;
+   background-color: #fff;
+  position: relative;
+  /* border: 1px solid black; */
+  box-shadow: 0 8px 14px #000;
+  border-radius: 50px;
+}
+.table-admin {
+  width: 1000px;
+  height: 900px;
+  background-color: #000;
+  position: relative;
+}
